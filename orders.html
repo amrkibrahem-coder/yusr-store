@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>اشترِ الآن وادفع لاحقًا | متجر يسر للتقسيط</title>
+<meta name="description" content="متجر يسر للتقسيط — سيولة مالية فورية عبر تابي وتمارا وبطاقة الراجحي تصل إلى 30,000 ريال.">
+<meta name="theme-color" content="#0f3b36">
+<link rel="icon" href="logo.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="orders">
+<style>
+.oh{padding:120px 20px 8px;text-align:center}
+.oh h1{font-size:clamp(32px,5vw,44px);font-weight:800;margin-top:18px}
+.of{max-width:640px;margin:24px auto 0;padding:24px}
+.pks{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
+.pk{display:flex;flex-direction:column;gap:2px;align-items:center;padding:16px 8px;border-radius:16px;border:1px solid var(--border);background:var(--secondary);font:inherit;cursor:pointer;color:var(--fg)}
+.pk span{font-size:20px;font-weight:800}.pk small{font-size:13px;color:var(--muted-fg)}
+.pk.on{background:var(--grad);color:#fff;border-color:var(--primary)}.pk.on small{color:#fffd}
+.fld{display:block;margin-top:20px;text-align:right}
+.fld input{width:100%;margin-top:8px;font:inherit;font-size:16px;padding:12px 14px;border-radius:12px;border:1px solid var(--border);background:#fff}
+.fld input:focus{outline:2px solid var(--gold);border-color:transparent}
+.aff{max-width:900px;margin:48px auto 0;padding:clamp(28px,5vw,44px);border-radius:24px;background:var(--grad);color:#fff;text-align:center}
+.aff h2{font-size:clamp(26px,4vw,34px);font-weight:800}
+.aff>p{opacity:.9;margin:10px 0 0}
+.afg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:28px 0}
+.afg div{background:#ffffff1a;border:1px solid #ffffff2a;border-radius:18px;padding:18px 10px}
+.afg b{display:block;font-size:22px;font-weight:800;color:var(--gold)}.afg span{font-size:13px;opacity:.85}
+@media(max-width:560px){.afg{grid-template-columns:1fr}}
+</style>
+<div id="hdr"></div>
+<main>
+<section class="oh">
+  <span class="pm rajhi" style="height:64px;font-size:16px;padding:0 22px">اشترِ الحين<br>ادفع بعدين</span>
+  <h1>اشترِ الآن وادفع لاحقًا</h1>
+  <p class="lead">حوّل رصيدك إلى حسابك البنكي بخطوات بسيطة</p>
+</section>
+<section id="order" style="padding:0 20px">
+  <div class="card of">
+    <p class="lbl">اختر الباقة</p>
+    <div class="pks" id="packs"></div>
+    <div class="box" style="margin-top:20px"><div class="row"><span>الصافي لحسابك</span><span id="net" style="font-size:20px;color:var(--primary)"></span></div></div>
+    <label class="fld"><span class="lbl">الكود التسويقي (اختياري)</span><input id="code" dir="ltr" autocomplete="off"></label>
+    <a class="btn" id="go" href="#" target="_blank" rel="noreferrer" style="width:100%;margin-top:22px;padding:16px"><span class="msg-ic"></span>أرسل الطلب عبر واتساب</a>
+    <p class="note">سيُفتح واتساب برسالة جاهزة فيها الباقة التي اخترتها.</p>
+  </div>
+</section>
+<section id="affiliate" style="padding:0 20px">
+  <div class="aff">
+    <h2>التسويق بالعمولة</h2>
+    <p>عمولتك 10٪ من صافي الربح، والصرف يوم 27 ميلادي.</p>
+    <div class="afg"><div><b>10٪</b><span>من صافي الربح</span></div><div><b>27 ميلادي</b><span>الصرف الشهري</span></div><div><b>رابطك الخاص</b><span>طلبات باسمك</span></div></div>
+    <a class="btn white wa-link">انضم إلى مسوّقي يسر ←</a>
+  </div>
+</section>
+</main>
+<div style="height:48px"></div>
+<div id="ftr"></div>
+
+<script src="app.js"></script>
+</body>
+</html>

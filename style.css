@@ -1,0 +1,125 @@
+/* متجر يسر للتقسيط — same layout as the reference site, Yusr green & gold palette */
+:root{
+  --bg:#faf7f0;--fg:#13302c;--card:#fff;--primary:#0f3b36;--primary-fg:#fff;--glow:#1e5a52;
+  --gold:#d6b06a;--gold-d:#b48a43;--secondary:#f2ead8;--muted:#f1ece2;--muted-fg:#5f6b66;--border:#e6dccb;
+  --grad:linear-gradient(135deg,#0f3b36,#1e5a52 55%,#b48a43);
+  --grad-hero:radial-gradient(ellipse 80% 60% at 70% 0%,#d6b06a33,transparent 60%);
+  --sh-soft:0 4px 24px -8px #0f3b3638;--sh-el:0 24px 60px -24px #0f3b364d;--sh-glow:0 0 60px -10px #d6b06a66;
+  --wa:#25d366;
+}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 Tajawal,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+[hidden]{display:none!important}
+h1,h2,h3{margin:0;line-height:1.25}
+svg.i{width:1.15em;height:1.15em;flex:none}
+.wrap{max-width:1152px;margin:auto;padding:0 20px}
+.narrow{max-width:768px;margin:auto;padding:0 20px;text-align:center}
+.pill{display:inline-flex;align-items:center;gap:8px;border-radius:99px;background:var(--secondary);color:var(--primary);padding:6px 16px;font-size:14px;font-weight:700}
+.kicker{font-size:14px;font-weight:700;color:var(--gold-d)}
+.h2{font-size:clamp(28px,4vw,36px);font-weight:800;margin-top:14px}
+.lead{color:var(--muted-fg);margin-top:12px}
+.tg{background:linear-gradient(135deg,var(--gold-d),var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:99px;background:var(--grad);color:#fff;font-weight:700;padding:14px 28px;box-shadow:var(--sh-soft);transition:transform .2s;border:0;cursor:pointer;font:inherit;font-weight:700}
+.btn:hover{transform:translateY(-2px)}
+.btn.solid{background:var(--primary)}
+.btn.white{background:#fff;color:var(--primary);box-shadow:0 10px 30px -10px #0005}
+.card{background:var(--card);border:1px solid var(--border);border-radius:24px;box-shadow:var(--sh-soft)}
+.grid4{display:grid;gap:20px;grid-template-columns:repeat(4,minmax(0,1fr))}
+.grid3{display:grid;gap:20px;grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:1000px){.grid4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){.grid3{grid-template-columns:1fr}}
+@media(max-width:560px){.grid4{grid-template-columns:1fr}}
+section{position:relative}
+.sec{padding:48px 0}
+
+/* header */
+.hdr{position:fixed;inset:0 0 auto;z-index:50;background:#faf7f0cc;backdrop-filter:blur(12px);border-bottom:1px solid #e6dccb99}
+.hdr .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:80px}
+.hdr .logo img{height:68px;width:auto}
+.nav{display:flex;gap:30px}
+.nav a{font-size:14px;font-weight:600;color:#13302ccc}
+.nav a:hover,.nav a.on{color:var(--gold-d)}
+.hdr .btn{padding:10px 20px;font-size:14px}
+.burger{display:none;width:44px;height:44px;border:1px solid var(--border);border-radius:10px;background:none;color:var(--fg);cursor:pointer;align-items:center;justify-content:center}
+.mnav{display:none;flex-direction:column;padding:8px 20px 18px;border-top:1px solid var(--border)}
+.mnav a{padding:12px 0;font-weight:600;border-bottom:1px solid var(--border)}
+.mnav.open{display:flex}
+@media(max-width:820px){.nav,.hdr .btn.desk{display:none}.burger{display:flex}}
+
+/* WhatsApp big button */
+.wab{display:inline-flex;align-items:center;gap:12px;border-radius:99px;background:var(--wa);color:#fff;padding:8px 20px 8px 8px;box-shadow:var(--sh-el);transition:transform .2s}
+.wab:hover{transform:translateY(-2px) scale(1.03)}
+.wab .ic{position:relative;width:48px;height:48px;display:flex;align-items:center;justify-content:center}
+.wab .ic b{position:absolute;inset:0;border-radius:50%;border:2px solid #fffb;animation:ring 2s cubic-bezier(0,0,.2,1) infinite}
+.wab .ic b+b{animation-delay:.7s}
+.wab .ic i{position:relative;width:48px;height:48px;border-radius:50%;background:#fff;color:var(--wa);display:flex;align-items:center;justify-content:center}
+.wab .ic svg{width:24px;height:24px;animation:call 2.4s ease-in-out infinite}
+.wab .t{display:flex;flex-direction:column;line-height:1.25;text-align:right}
+.wab .t strong{font-size:18px;font-weight:800}.wab .t small{font-size:12px;font-weight:600}
+@media(max-width:600px){.wab{width:100%;justify-content:center}}
+@keyframes ring{0%{transform:scale(1);opacity:1}100%{transform:scale(1.6);opacity:0}}
+@keyframes call{0%,100%{transform:rotate(0)}10%,30%{transform:rotate(-14deg)}20%,40%{transform:rotate(14deg)}50%{transform:rotate(0)}}
+@keyframes ping{75%,100%{transform:scale(2);opacity:0}}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+.dot{position:relative;display:inline-flex;width:10px;height:10px}
+.dot::before,.dot::after{content:"";position:absolute;inset:0;border-radius:50%;background:#22c55e}
+.dot::before{animation:ping 1s cubic-bezier(0,0,.2,1) infinite;opacity:.75}
+.online{display:flex;align-items:center;justify-content:center;gap:8px;font-size:14px;font-weight:700;color:#16a34a}
+
+/* floating WhatsApp */
+.waf{position:fixed;left:14px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:50;display:flex;flex-direction:column;align-items:center;gap:6px;animation:float 4s ease-in-out infinite}
+.waf>span:first-child{position:relative;width:60px;height:60px;border-radius:24px;background:var(--wa);color:#fff;display:flex;align-items:center;justify-content:center;box-shadow:var(--sh-el);rotate:-7deg;transition:.3s}
+.waf:hover>span:first-child{rotate:0deg;scale:1.08}
+.waf svg{width:30px;height:30px}
+.waf em{position:absolute;top:-4px;left:-4px;width:20px;height:20px;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center}
+.waf em::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--wa)}
+.waf>span:last-child{border-radius:99px;background:var(--wa);color:#fff;font-size:11px;font-weight:800;padding:2px 14px;box-shadow:var(--sh-soft)}
+
+/* provider marks (text badges in place of third-party logos) */
+.prov{display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap}
+.pm{display:inline-flex;align-items:center;justify-content:center;height:30px;padding:0 12px;border-radius:8px;font-weight:800;font-size:15px;letter-spacing:.3px;font-family:system-ui,sans-serif}
+.pm.tabby{background:#3bffc1;color:#141414}
+.pm.tamara{background:linear-gradient(90deg,#f8c5a8,#d9b8f0,#a9c9f5);color:#141414}
+.pm.rajhi{background:#1b2f8f;color:#fff;font-family:Tajawal,sans-serif;font-size:13px;height:44px;border-radius:10px;line-height:1.15;text-align:center}
+.pm.big{height:46px;font-size:22px;padding:0 20px;border-radius:12px}
+.vr{width:1px;height:28px;background:var(--border)}
+
+/* footer */
+.ftr{border-top:1px solid var(--border);background:#f2ead84d;padding:32px 0 100px;text-align:center}
+.ftr .wrap{display:flex;flex-direction:column;align-items:center;gap:22px}
+.ftr img{height:72px;width:auto}
+.ftr p{max-width:440px;margin:0;font-size:14px;color:var(--muted-fg)}
+.ftr nav{display:flex;flex-wrap:wrap;justify-content:center;gap:24px;font-size:14px;font-weight:600}
+.ftr nav a:hover{color:var(--gold-d)}
+.ftr small{font-size:12px;color:var(--muted-fg)}
+
+/* calculator */
+.calc{max-width:768px;margin:28px auto 0;padding:24px;border-radius:24px;background:#fff;border:1px solid var(--border);box-shadow:var(--sh-el)}
+@media(min-width:768px){.calc{padding:40px}}
+.calc .amt{font-size:36px;font-weight:800;margin:6px 0 0}
+.calc .amt span,.cur{font-size:20px;color:var(--gold-d)}
+.lbl{font-size:14px;font-weight:600;color:var(--muted-fg);margin:0}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:8px;border-radius:99px;margin-top:24px;cursor:pointer;accent-color:var(--primary)}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:24px;height:24px;border-radius:50%;background:var(--primary);border:4px solid #fff;box-shadow:0 2px 8px #0004}
+input[type=range]::-moz-range-thumb{width:20px;height:20px;border-radius:50%;background:var(--primary);border:4px solid #fff}
+.lim{display:flex;justify-content:space-between;font-size:12px;font-weight:600;color:var(--muted-fg);margin-top:8px}
+.ns{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.ns button{min-width:52px;min-height:44px;border-radius:12px;border:1px solid var(--border);background:var(--secondary);font:inherit;font-weight:700;cursor:pointer;color:var(--fg)}
+.ns button.on{background:var(--grad);color:#fff;border-color:var(--primary)}
+.row{display:flex;align-items:center;justify-content:space-between;padding:6px 0;font-size:14px}
+.row span:first-child{color:var(--muted-fg)}
+.row span:last-child{font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap}
+.row .m{color:var(--muted-fg)}
+.seg{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px;padding:4px;border-radius:12px;background:var(--muted)}
+.seg button{border:0;border-radius:9px;padding:10px;font:inherit;font-size:14px;font-weight:700;background:none;color:var(--muted-fg);cursor:pointer}
+.seg button.on{background:var(--grad);color:#fff}
+.box{margin-top:32px;border-radius:16px;background:#f2ead899;padding:20px;text-align:right}
+.hr{height:1px;background:var(--border);margin:12px 0}
+.res{margin-top:16px;border-radius:16px;background:var(--primary);color:#fff;padding:20px}
+.res small{font-size:14px;opacity:.8}.res p{margin:4px 0 0;font-size:36px;font-weight:800}
+.note{font-size:12px;color:var(--muted-fg);text-align:center;margin-top:12px}
+
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
