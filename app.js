@@ -1,6 +1,7 @@
 /* ===== متجر يسر للتقسيط ===== */
 /* ضع رقم الواتساب هنا (بدون + أو أصفار في البداية) — Put your WhatsApp number here */
-const WA_NUMBER = "966500000000";
+const WA_NUMBER = "966550457905";
+const PHONE = "0550457905";
 const WA = "https://wa.me/" + WA_NUMBER;
 const BRAND = "يسر";
 
@@ -29,6 +30,7 @@ if (ftr) ftr.outerHTML = `<footer class="ftr"><div class="wrap">
   <img src="logo.webp" alt="متجر يسر للتقسيط">
   <p>متجر يسر للتقسيط يوفر لك سيولة مالية فورية عبر تابي وتمارا — حوّل مشترياتك إلى كاش بسهولة وأمان.</p>
   <nav><a href="index.html#home">الرئيسية</a><a href="index.html#features">المميزات</a><a href="index.html#steps">كيف أطلب؟</a><a href="${WA}" target="_blank" rel="noreferrer">تواصل واتساب</a><a href="privacy.html">سياسة الخصوصية</a></nav>
+  <a href="tel:+966550457905" dir="ltr" style="font-weight:800;font-size:18px;color:var(--primary)">${PHONE}</a>
   <small>© ${new Date().getFullYear()} متجر يسر للتقسيط. جميع الحقوق محفوظة.</small>
 </div></footer>
 <a class="waf" href="${WA}" target="_blank" rel="noreferrer" aria-label="اطلب الآن عبر واتساب"><span>${ic.wa}<em></em></span><span>متصل</span></a>`;
