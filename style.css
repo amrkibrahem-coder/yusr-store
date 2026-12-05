@@ -123,3 +123,12 @@ input[type=range]::-moz-range-thumb{width:20px;height:20px;border-radius:50%;bac
 .note{font-size:12px;color:var(--muted-fg);text-align:center;margin-top:12px}
 
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+/* partner logos */
+.lg{display:inline-flex;align-items:center;gap:7px;height:32px;direction:ltr;transition:opacity .2s}
+a.lg:hover{opacity:.7}
+.lg .lgi{height:100%;width:auto;border-radius:8px}
+.lg .tb{font:800 21px/1 system-ui,-apple-system,"Segoe UI",sans-serif;color:#141414;letter-spacing:-.5px}
+.lg .tmw{height:52%;width:auto}
+.lg.big{height:52px;gap:10px}.lg.big .lgi{border-radius:13px}.lg.big .tb{font-size:32px}
+.calc .lg{height:26px}.calc .lg .tb{font-size:17px}
