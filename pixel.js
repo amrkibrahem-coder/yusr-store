@@ -53,3 +53,23 @@
     if (a) ttq.track("Contact", { content_name: (a.textContent || "").trim().slice(0, 60) });
   }, true);
 })(window, document);
+
+
+/* Snap Pixel — يعمل فقط على الدومين الرسمي */
+(function (e, t, n) {
+  if (!["yusrstore-ksa.com", "www.yusrstore-ksa.com"].includes(e.location.hostname)) return;
+  if (e.snaptr) return;
+  var a = e.snaptr = function () { a.handleRequest ? a.handleRequest.apply(a, arguments) : a.queue.push(arguments); };
+  a.queue = [];
+  var r = t.createElement("script"); r.async = true; r.src = n;
+  var u = t.getElementsByTagName("script")[0]; u.parentNode.insertBefore(r, u);
+
+  snaptr("init", "44da769c-354a-4692-93bf-da66e3e98b6a", {});
+  snaptr("track", "PAGE_VIEW");
+
+  /* كل ضغطة على زر واتساب = حدث SIGN_UP (عميل محتمل) في سناب */
+  t.addEventListener("click", function (ev) {
+    var link = ev.target.closest && ev.target.closest('a[href*="wa.me"]');
+    if (link) snaptr("track", "SIGN_UP", { sign_up_method: "whatsapp", description: (link.textContent || "").trim().slice(0, 60) });
+  }, true);
+})(window, document, "https://sc-static.net/scevent.min.js");
